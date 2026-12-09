@@ -1,12 +1,12 @@
-# Devbox<sup>ai</sup> — ดาวน์โหลดและติดตั้ง
+# Devbox — ดาวน์โหลดและติดตั้ง
 
 ชุดเครื่องมือพัฒนาเว็บและโปรแกรมบน Windows: Nginx + PHP, MariaDB + phpMyAdmin, Node.js, Python, VS Code และ Git อยู่ในโฟลเดอร์เดียว ไม่ต้องติดตั้งทีละโปรแกรม ใช้ได้ฟรี
 
-**พัฒนาโดย [devcorner.com](https://devcorner.com)**
+**พัฒนาโดย [devconer.com](https://devconer.com)**
 
 ## ดาวน์โหลด
 
-**[⬇ DevBox-2.12.0-setup-win-x64.exe](https://github.com/viratchai890/DevBox-download/releases/download/v2.12.0/DevBox-2.12.0-setup-win-x64.exe)** (485 MB)
+**[⬇ DevBox-2.12.1-setup-win-x64.exe](https://github.com/viratchai890/DevBox-download/releases/download/v2.12.1/DevBox-2.12.1-setup-win-x64.exe)** (485 MB)
 
 รุ่นอื่นและบันทึกการเปลี่ยนแปลงดูได้ที่หน้า [Releases](https://github.com/viratchai890/DevBox-download/releases)
 
@@ -18,7 +18,7 @@
 
 ## ติดตั้ง
 
-1. ดับเบิลคลิกไฟล์ `DevBox-2.12.0-setup-win-x64.exe`
+1. ดับเบิลคลิกไฟล์ `DevBox-2.12.1-setup-win-x64.exe`
 2. ถ้า Windows ขึ้นว่า **Windows protected your PC** ให้กด **More info** แล้วกด **Run anyway** (ตัวติดตั้งยังไม่มีใบรับรองแบบเสียเงิน Windows จึงเตือนไฟล์ใหม่ทุกไฟล์)
 3. อ่านสัญญาอนุญาต เลือก **ยอมรับ** แล้วกด **ถัดไป**
 4. เลือกโฟลเดอร์ติดตั้ง ค่าเริ่มต้นคือ `C:\DevBox` จะเลือก `D:\DevBox` ก็ได้
@@ -61,7 +61,7 @@
 ติดตั้งแบบไม่มีหน้าต่าง:
 
 ```bat
-DevBox-2.12.0-setup-win-x64.exe /VERYSILENT /DIR="D:\DevBox"
+DevBox-2.12.1-setup-win-x64.exe /VERYSILENT /DIR="D:\DevBox"
 ```
 
 | ตัวเลือก | ความหมาย |
@@ -76,10 +76,10 @@ DevBox-2.12.0-setup-win-x64.exe /VERYSILENT /DIR="D:\DevBox"
 เปิด PowerShell ในโฟลเดอร์ที่โหลดไฟล์ไว้ แล้วรัน:
 
 ```powershell
-Get-FileHash .\DevBox-2.12.0-setup-win-x64.exe -Algorithm SHA256
+Get-FileHash .\DevBox-2.12.1-setup-win-x64.exe -Algorithm SHA256
 ```
 
-ค่าต้องตรงกับ `3C34F5B4CB875F3F9030303A9F8F5B7F7EFCFE2AA88831A999A405D67CD17C49` (มีในไฟล์ `.sha256` ในหน้า Release ด้วย)
+ค่าต้องตรงกับ `289944DDD395BFA6B60FEEF6A402838C47AE4860C577BF70AD047B541649AC34` (มีในไฟล์ `.sha256` ในหน้า Release ด้วย)
 
 ## ปัญหาที่พบบ่อย
 
@@ -91,4 +91,4 @@ Get-FileHash .\DevBox-2.12.0-setup-win-x64.exe -Algorithm SHA256
 
 Devbox ใช้ได้ฟรีและแจกต่อได้เมื่อเป็นชุดเดิมและไม่คิดเงิน ห้ามดัดแปลงหรือขาย อ่านฉบับเต็มที่ [LICENSE.md](LICENSE.md) โปรแกรมของผู้อื่นที่มากับชุดใช้สัญญาอนุญาตของตัวเอง ดู [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)
 
-Devbox • พัฒนาโดย [devcorner.com](https://devcorner.com)
+Devbox • พัฒนาโดย [devconer.com](https://devconer.com)

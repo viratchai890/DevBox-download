@@ -1,6 +1,6 @@
 # สัญญาอนุญาตใช้งาน Devbox (Devbox Freeware License 1.0)
 
-ลิขสิทธิ์ © 2026 Viratchai (Devbox by Viratchai) สงวนสิทธิ์ทุกประการ เว้นแต่ที่อนุญาตไว้ในสัญญานี้
+ลิขสิทธิ์ © 2026 devconer.com (ผู้พัฒนา Devbox) สงวนสิทธิ์ทุกประการ เว้นแต่ที่อนุญาตไว้ในสัญญานี้
 
 "ซอฟต์แวร์" ในสัญญานี้หมายถึงโปรแกรม Devbox ได้แก่ `DevBox.exe`, `DevBox.Cli.exe`, สคริปต์ ไฟล์ตั้งค่าเริ่มต้น เอกสาร และไฟล์อื่นที่ผู้พัฒนา Devbox สร้างขึ้น ส่วนโปรแกรมของผู้อื่นที่มากับชุดหรือดาวน์โหลดภายหลังไม่อยู่ในความหมายนี้ (ดูข้อ 4)
 
@@ -52,7 +52,7 @@ Devbox มากับหรือดาวน์โหลดโปรแกร�
 
 # Devbox Freeware License 1.0 (English translation)
 
-Copyright © 2026 Viratchai (Devbox by Viratchai). All rights reserved except as granted below.
+Copyright © 2026 devconer.com (developer of Devbox). All rights reserved except as granted below.
 
 "Software" means the Devbox program: `DevBox.exe`, `DevBox.Cli.exe`, and the scripts, default settings, documents and other files made by the Devbox developer. Third-party programs bundled with it or downloaded by it are not part of the Software (see section 4).
 
