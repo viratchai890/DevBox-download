@@ -91,4 +91,4 @@ Get-FileHash .\DevBox-2.12.0-setup-win-x64.exe -Algorithm SHA256
 
 Devbox ใช้ได้ฟรีและแจกต่อได้เมื่อเป็นชุดเดิมและไม่คิดเงิน ห้ามดัดแปลงหรือขาย อ่านฉบับเต็มที่ [LICENSE.md](LICENSE.md) โปรแกรมของผู้อื่นที่มากับชุดใช้สัญญาอนุญาตของตัวเอง ดู [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)
 
-© 2026 Viratchai (Devbox by Viratchai) • พัฒนาโดย [devcorner.com](https://devcorner.com)
+Devbox • พัฒนาโดย [devcorner.com](https://devcorner.com)
